@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi there 👋, I'm Kaitlin!
 
-<!--
-**kaitlin12210/kaitlin12210** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a speech-language pathology graduate student interested in language, technology, accessibility, and research.  
+- 🎓 Currently finishing my master's in SLP
 
-Here are some ideas to get you started:
+- 💻 Learning about programming and its intersection with healthcare
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌎 Enjoy traveling, learning languages, and exploring history & art  
+
+📫 **How to reach me:** [LinkedIn](https://www.linkedin.com/in/kaitlin12210/)
+
+---
+*Helping people communicate is my passion.*
